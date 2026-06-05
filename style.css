@@ -1,0 +1,39 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070416;
+  overflow: hidden;
+  touch-action: none;
+  font-family: monospace;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+#touchControls {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 18px;
+  pointer-events: none;
+}
+
+#touchControls button {
+  pointer-events: auto;
+  width: 92px;
+  height: 54px;
+  border: 3px solid #fff;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font: bold 16px monospace;
+  border-radius: 10px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #touchControls { display: none; }
+}
